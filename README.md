@@ -45,6 +45,8 @@
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Telegram](https://img.shields.io/badge/Telegram_Bots-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
+![WhatsApp](https://img.shields.io/badge/WhatsApp_Automation-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
+![n8n](https://img.shields.io/badge/Workflow_Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 
 - **E-Commerce & CMS:** Magento 2 (Commerce & Community), Custom Modules, Plugins, Observers, Declarative Schema, M1→M2 Migrations, WordPress Custom Themes & Plugins, WooCommerce
 - **Automation, Bots & AI Agents:** WordPress Automation (auto-publishing, content/product sync, REST & webhooks), Telegram Bot & Channel Automation, WhatsApp OTP & Alert Workflows, AI Coding & Job-Search Agents, Headless Browser & Cron Pipelines
@@ -56,8 +58,10 @@
 ---
 
 ### 🤖 Automation, AI & Full-Stack Solutions I Build
+- **WhatsApp Automation:** WhatsApp Business/Cloud API & self-hosted WhatsApp OTP authentication, automated order/payment alerts, customer support bots, and webhook-driven messaging (`YouPI-PG`).
+- **Telegram Automation:** Custom Telegram bots for real-time server/VPS alerts, channel & group publishing, inline admin dashboards, and automated command workflows.
 - **WordPress & WooCommerce Automation:** Automated content/SEO publishing, bulk product & inventory sync from ERP/APIs, custom webhook/cron pipelines, and headless WordPress integrations.
-- **Telegram & WhatsApp Automation:** Custom Telegram bots for real-time ops alerts, channel/group management, admin commands, and WhatsApp OTP/order notification workflows.
+- **Browser, API & Workflow Automation:** Headless browser automation (Puppeteer/Playwright), n8n & webhook orchestration, scheduled cron pipelines, and automated data/lead sync.
 - **AI Agents & Ops Tooling:** Autonomous job-search/application agents, AI-assisted VPS & server ops dashboards (**TahirOps**), and LLM-powered admin panels on **Cloudflare Pages & Workers**.
 - **Cross-Platform Mobile & POS Systems:** End-to-end **Flutter** mobile apps + **Node.js / Next.js** backends for restaurant table-ordering POS, gym ledgers, local transit, and commerce platforms.
 
