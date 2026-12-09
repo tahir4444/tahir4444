@@ -42,11 +42,24 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram_Bots-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
 
-- **E-Commerce & CMS:** Magento 2 (Commerce & Community), Custom Modules, Plugins, Observers, Declarative Schema, M1→M2 Migrations, WordPress Custom Themes & Plugins
-- **Backend & APIs:** PHP 7/8, Laravel (6+ yrs), Symfony (4+ yrs), CodeIgniter, Node.js, REST, GraphQL, SOAP, ERP/OMS/SAP/Oracle Integrations
-- **Payments & Shipping:** Stripe Connect, Braintree, PayPal, Razorpay, Paytm, DHL, FedEx
-- **DevOps & Cloud:** Docker, GitHub Actions, GitLab CI, Jenkins, AWS, Azure, DigitalOcean, Nginx/Apache, Varnish, OpenSearch/Elasticsearch, RabbitMQ
+- **E-Commerce & CMS:** Magento 2 (Commerce & Community), Custom Modules, Plugins, Observers, Declarative Schema, M1→M2 Migrations, WordPress Custom Themes & Plugins, WooCommerce
+- **Automation, Bots & AI Agents:** WordPress Automation (auto-publishing, content/product sync, REST & webhooks), Telegram Bot & Channel Automation, WhatsApp OTP & Alert Workflows, AI Coding & Job-Search Agents, Headless Browser & Cron Pipelines
+- **Backend & APIs:** PHP 7/8, Laravel (6+ yrs), Symfony (4+ yrs), CodeIgniter, Node.js (ES6), Python, REST, GraphQL, SOAP, ERP/OMS/SAP/Oracle Integrations
+- **Mobile & Edge:** Flutter (Android/iOS with OTA release pipelines), Next.js, React, Cloudflare Workers / Pages / D1 / KV / Tunnels
+- **Payments & Shipping:** Stripe Connect, Braintree, PayPal, Razorpay, Paytm, Self-Hosted UPI (`YouPI-PG`), DHL, FedEx
+- **DevOps & Cloud:** Docker, GitHub Actions, GitLab CI, Jenkins, AWS, Azure, Oracle Cloud VPS, DigitalOcean, Nginx/Apache, Varnish, OpenSearch/Elasticsearch, RabbitMQ
+
+---
+
+### 🤖 Automation, AI & Full-Stack Solutions I Build
+- **WordPress & WooCommerce Automation:** Automated content/SEO publishing, bulk product & inventory sync from ERP/APIs, custom webhook/cron pipelines, and headless WordPress integrations.
+- **Telegram & WhatsApp Automation:** Custom Telegram bots for real-time ops alerts, channel/group management, admin commands, and WhatsApp OTP/order notification workflows.
+- **AI Agents & Ops Tooling:** Autonomous job-search/application agents, AI-assisted VPS & server ops dashboards (**TahirOps**), and LLM-powered admin panels on **Cloudflare Pages & Workers**.
+- **Cross-Platform Mobile & POS Systems:** End-to-end **Flutter** mobile apps + **Node.js / Next.js** backends for restaurant table-ordering POS, gym ledgers, local transit, and commerce platforms.
 
 ---
 
