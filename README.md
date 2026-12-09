@@ -1,34 +1,34 @@
-# Hi, I'm Mohd. Tahir 👋
+# Mohd. Tahir
+
+Technical Lead — Magento 2 / Adobe Commerce, PHP (Laravel / Symfony), WordPress, Node.js & Automation
+
+Available for Remote (Global / India), Full-Time, or Contract roles.
 
 [![Profile Views](https://komarev.com/ghpvc/?username=tahir4444&color=0e75b6&style=flat-square)](https://github.com/tahir4444)
 [![GitHub Followers](https://img.shields.io/github/followers/tahir4444?style=flat-square&logo=github&color=181717)](https://github.com/tahir4444?tab=followers)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/tahirmohd4444/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-tahirmohd4444-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/tahirmohd4444/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-tahirmohd.com-2ea44f?style=flat-square&logo=googlechrome&logoColor=white)](https://tahirmohd.com)
 
-### Technical Lead — Magento 2 / Adobe Commerce · PHP / Laravel / Symfony · WordPress & E-Commerce Architect
-
-🟢 **Available Immediately** for **Remote (Global / India)**, **Full-Time**, or **Contract** roles.
-
-🌐 **Portfolio:** [tahirmohd.com](https://tahirmohd.com) · 💼 **LinkedIn:** [linkedin.com/in/tahirmohd4444](https://www.linkedin.com/in/tahirmohd4444/) · 📧 **Email:** [tahir4444@gmail.com](mailto:tahir4444@gmail.com)
+**Portfolio:** [tahirmohd.com](https://tahirmohd.com) · **LinkedIn:** [linkedin.com/in/tahirmohd4444](https://www.linkedin.com/in/tahirmohd4444/) · **Email:** [tahir4444@gmail.com](mailto:tahir4444@gmail.com)
 
 ---
 
-### 📄 Download 2-Page Resumes
-- 🛒 **[Magento 2 / Adobe Commerce Technical Lead (PDF)](https://tahirmohd.com/resumes/Mohd_Tahir_Magento_Tech_Lead_Resume.pdf)**
-- ⚙️ **[Senior PHP / Laravel / Symfony Backend Lead (PDF)](https://tahirmohd.com/resumes/Mohd_Tahir_PHP_Laravel_Backend_Lead_Resume.pdf)**
-- 📝 **[Senior WordPress & CMS Technical Lead (PDF)](https://tahirmohd.com/resumes/Mohd_Tahir_WordPress_WooCommerce_Lead_Resume.pdf)**
+### Resumes (PDF)
+- [Magento 2 / Adobe Commerce Technical Lead](https://tahirmohd.com/resumes/Mohd_Tahir_Magento_Tech_Lead_Resume.pdf)
+- [Senior PHP / Laravel / Symfony Backend Lead](https://tahirmohd.com/resumes/Mohd_Tahir_PHP_Laravel_Backend_Lead_Resume.pdf)
+- [Senior WordPress & CMS Technical Lead](https://tahirmohd.com/resumes/Mohd_Tahir_WordPress_WooCommerce_Lead_Resume.pdf)
 
 ---
 
-### 🚀 Key Impact (13+ Years Experience)
-- **450,000+ Configurable SKUs** migrated & synchronized across Magento 2, OMS, and centralized **Oracle** analytics databases.
-- **-40% Page & API Load Times** achieved via Varnish, Redis, OpenSearch/Elasticsearch, CDN tuning, and MySQL query refactoring.
-- **+18% Checkout Conversion** through UX/checkout re-engineering on multi-store Magento Commerce platforms.
-- **50+ Production Websites & CMS Portals** delivered across retail, B2B, travel, and enterprise sectors.
+### Experience Highlights (13+ Years)
+- Migrated and synced **450,000+ configurable SKUs** across Magento 2, OMS, and centralized **Oracle** analytics databases.
+- Reduced page and API response times by **40%** using Varnish, Redis, OpenSearch/Elasticsearch, CDN caching, and MySQL query optimization.
+- Improved checkout conversion by **18%** through checkout and UX re-engineering on multi-store Magento Commerce setups.
+- Delivered **50+ production websites and CMS portals** across retail, B2B, travel, and enterprise sectors.
 
 ---
 
-### 🛠️ Core Tech Stack
+### Tech Stack
 
 ![PHP](https://img.shields.io/badge/PHP_7%2F8-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Magento](https://img.shields.io/badge/Magento_2-EE672F?style=for-the-badge&logo=magento&logoColor=white)
@@ -48,26 +48,16 @@
 ![WhatsApp](https://img.shields.io/badge/WhatsApp_Automation-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
 ![n8n](https://img.shields.io/badge/Workflow_Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 
-- **E-Commerce & CMS:** Magento 2 (Commerce & Community), Custom Modules, Plugins, Observers, Declarative Schema, M1→M2 Migrations, WordPress Custom Themes & Plugins, WooCommerce
-- **Automation, Bots & AI Agents:** WordPress Automation (auto-publishing, content/product sync, REST & webhooks), Telegram Bot & Channel Automation, WhatsApp OTP & Alert Workflows, AI Coding & Job-Search Agents, Headless Browser & Cron Pipelines
-- **Backend & APIs:** PHP 7/8, Laravel (6+ yrs), Symfony (4+ yrs), CodeIgniter, Node.js (ES6), Python, REST, GraphQL, SOAP, ERP/OMS/SAP/Oracle Integrations
-- **Mobile & Edge:** Flutter (Android/iOS with OTA release pipelines), Next.js, React, Cloudflare Workers / Pages / D1 / KV / Tunnels
-- **Payments & Shipping:** Stripe Connect, Braintree, PayPal, Razorpay, Paytm, Self-Hosted UPI (`YouPI-PG`), DHL, FedEx
+- **E-Commerce & CMS:** Magento 2 (Commerce & Community), custom modules, plugins, observers, declarative schema, M1-to-M2 migrations, WordPress custom themes/plugins, WooCommerce
+- **Automation & Bots:** WordPress auto-publishing and ERP/inventory sync, Telegram bots (server alerts, channel automation, admin commands), WhatsApp Business/Cloud API & self-hosted OTP/order alerts, Puppeteer/Playwright browser automation, n8n & webhook pipelines
+- **Backend & APIs:** PHP 7/8, Laravel, Symfony, CodeIgniter, Node.js (ES6), Python, REST, GraphQL, SOAP, ERP/OMS/SAP/Oracle integrations
+- **Mobile & Edge:** Flutter (Android/iOS), Next.js, React, Cloudflare Workers / Pages / D1 / KV / Tunnels
+- **Payments & Shipping:** Stripe Connect, Braintree, PayPal, Razorpay, Paytm, self-hosted UPI (`YouPI-PG`), DHL, FedEx
 - **DevOps & Cloud:** Docker, GitHub Actions, GitLab CI, Jenkins, AWS, Azure, Oracle Cloud VPS, DigitalOcean, Nginx/Apache, Varnish, OpenSearch/Elasticsearch, RabbitMQ
 
 ---
 
-### 🤖 Automation, AI & Full-Stack Solutions I Build
-- **WhatsApp Automation:** WhatsApp Business/Cloud API & self-hosted WhatsApp OTP authentication, automated order/payment alerts, customer support bots, and webhook-driven messaging (`YouPI-PG`).
-- **Telegram Automation:** Custom Telegram bots for real-time server/VPS alerts, channel & group publishing, inline admin dashboards, and automated command workflows.
-- **WordPress & WooCommerce Automation:** Automated content/SEO publishing, bulk product & inventory sync from ERP/APIs, custom webhook/cron pipelines, and headless WordPress integrations.
-- **Browser, API & Workflow Automation:** Headless browser automation (Puppeteer/Playwright), n8n & webhook orchestration, scheduled cron pipelines, and automated data/lead sync.
-- **AI Agents & Ops Tooling:** Autonomous job-search/application agents, AI-assisted VPS & server ops dashboards (**TahirOps**), and LLM-powered admin panels on **Cloudflare Pages & Workers**.
-- **Cross-Platform Mobile & POS Systems:** End-to-end **Flutter** mobile apps + **Node.js / Next.js** backends for restaurant table-ordering POS, gym ledgers, local transit, and commerce platforms.
-
----
-
-### 🏢 Selected Enterprise Projects
+### Selected Enterprise Projects
 | Project | Scope & Architecture |
 | :--- | :--- |
 | **NewU (Dabur India Ltd.)** | 10K+ SKU Magento 2.4 beauty & personal care store with loyalty, promotions, Paytm/Razorpay, Redis, Varnish, Elasticsearch on AWS |
@@ -78,32 +68,19 @@
 
 ---
 
-### 🌟 Featured Open-Source & Public Repositories
-| Repository | Stack & Highlights |
+### Public Repositories
+| Repository | Description |
 | :--- | :--- |
-| **[YouPI-PG](https://github.com/tahir4444/YouPI-PG)** | Self-hosted UPI & COD payment gateway with zero per-transaction fees, dynamic QR, WhatsApp OTP, and universal JS checkout |
-| **[Ecommerce-MVP-Laravel-11](https://github.com/tahir4444/Ecommerce-MVP-Laravel-11)** | Full-featured e-commerce MVP built on Laravel 11 with modular catalog, cart, and order workflows |
-| **[Openitsolutions-NextJS-New](https://github.com/tahir4444/Openitsolutions-NextJS-New)** | Production business platform migrated to Next.js 16 + Cloudflare Pages |
-| **[Real-Time Chat App](https://github.com/tahir4444/Real-Time-User-Based-Chat-App-with-React-Node.js-Socket.IO)** | JWT-authenticated real-time messaging with React, Node.js, Express, and Socket.IO |
-| **[Tag-Audit SaaS](https://github.com/tahir4444/Tag-Audit-Web-Tracking-Tag-Management-SaaS)** | SaaS platform for automated website tracking tag audits, GTM integration, and analytics compliance |
-| **[CMS-Management-Python](https://github.com/tahir4444/CMS-Management-Python)** | Customer management system with integrated email server capabilities |
-
-> 💡 If you find any of these useful, consider giving a **⭐ Star** to support!
+| **[YouPI-PG](https://github.com/tahir4444/YouPI-PG)** | Self-hosted UPI & COD payment gateway with dynamic QR, WhatsApp OTP verification, and universal JS checkout |
+| **[Ecommerce-MVP-Laravel-11](https://github.com/tahir4444/Ecommerce-MVP-Laravel-11)** | E-commerce MVP built with Laravel 11 covering catalog, cart, and order workflows |
+| **[Openitsolutions-NextJS-New](https://github.com/tahir4444/Openitsolutions-NextJS-New)** | Business web platform built with Next.js 16 and deployed on Cloudflare Pages |
+| **[Real-Time Chat App](https://github.com/tahir4444/Real-Time-User-Based-Chat-App-with-React-Node.js-Socket.IO)** | JWT-authenticated real-time messaging app using React, Node.js, Express, and Socket.IO |
+| **[Tag-Audit SaaS](https://github.com/tahir4444/Tag-Audit-Web-Tracking-Tag-Management-SaaS)** | Web tracking tag audit and Google Tag Manager compliance platform |
+| **[CMS-Management-Python](https://github.com/tahir4444/CMS-Management-Python)** | Customer management system with integrated email server support |
 
 ---
 
-### 📊 GitHub Activity & Trophies
-
-<p align="center">
-  <a href="https://github.com/tahir4444?tab=achievements">
-    <img src="https://github-profile-trophy.vercel.app/?username=tahir4444&theme=onedark&no-frame=true&no-bg=false&margin-w=6&row=1" alt="GitHub Trophies" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tahir4444&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Mohd Tahir GitHub Stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tahir4444&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" height="170" />
-</p>
+### Contribution Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=tahir4444&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
@@ -111,6 +88,6 @@
 
 ---
 
-### 🤝 Let's Connect
-Looking for a **Technical Lead** or **Senior PHP / Magento 2 / Laravel / WordPress Architect**?  
-Reach out directly at **tahir4444@gmail.com** or **+91-9212142645** — or visit **[tahirmohd.com](https://tahirmohd.com)**.
+### Contact
+For **Technical Lead** or **Senior PHP / Magento 2 / Laravel / WordPress / Automation** roles:  
+**tahir4444@gmail.com** · **+91-9212142645** · **[tahirmohd.com](https://tahirmohd.com)**
