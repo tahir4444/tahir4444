@@ -1,5 +1,10 @@
 # Hi, I'm Mohd. Tahir 👋
 
+[![Profile Views](https://komarev.com/ghpvc/?username=tahir4444&color=0e75b6&style=flat-square)](https://github.com/tahir4444)
+[![GitHub Followers](https://img.shields.io/github/followers/tahir4444?style=flat-square&logo=github&color=181717)](https://github.com/tahir4444?tab=followers)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/tahirmohd4444/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-tahirmohd.com-2ea44f?style=flat-square&logo=googlechrome&logoColor=white)](https://tahirmohd.com)
+
 ### Technical Lead — Magento 2 / Adobe Commerce · PHP / Laravel / Symfony · WordPress & E-Commerce Architect
 
 🟢 **Available Immediately** for **Remote (Global / India)**, **Full-Time**, or **Contract** roles.
@@ -53,6 +58,39 @@
 | **Celloworld** | Omnichannel Magento 2 retail store + REST/CMS APIs powering Android & iOS apps, custom checkout, and Dockerized deployment |
 | **YodaCart** | Multi-vendor marketplace with vendor dashboards, Stripe Connect split payments, DHL/FedEx APIs, and GitHub Actions CI/CD |
 | **Luxor & BIADC** | Corporate product showcase and business portals with custom CMS, secure access controls, and technical SEO |
+
+---
+
+### 🌟 Featured Open-Source & Public Repositories
+| Repository | Stack & Highlights |
+| :--- | :--- |
+| **[YouPI-PG](https://github.com/tahir4444/YouPI-PG)** | Self-hosted UPI & COD payment gateway with zero per-transaction fees, dynamic QR, WhatsApp OTP, and universal JS checkout |
+| **[Ecommerce-MVP-Laravel-11](https://github.com/tahir4444/Ecommerce-MVP-Laravel-11)** | Full-featured e-commerce MVP built on Laravel 11 with modular catalog, cart, and order workflows |
+| **[Openitsolutions-NextJS-New](https://github.com/tahir4444/Openitsolutions-NextJS-New)** | Production business platform migrated to Next.js 16 + Cloudflare Pages |
+| **[Real-Time Chat App](https://github.com/tahir4444/Real-Time-User-Based-Chat-App-with-React-Node.js-Socket.IO)** | JWT-authenticated real-time messaging with React, Node.js, Express, and Socket.IO |
+| **[Tag-Audit SaaS](https://github.com/tahir4444/Tag-Audit-Web-Tracking-Tag-Management-SaaS)** | SaaS platform for automated website tracking tag audits, GTM integration, and analytics compliance |
+| **[CMS-Management-Python](https://github.com/tahir4444/CMS-Management-Python)** | Customer management system with integrated email server capabilities |
+
+> 💡 If you find any of these useful, consider giving a **⭐ Star** to support!
+
+---
+
+### 📊 GitHub Activity & Trophies
+
+<p align="center">
+  <a href="https://github.com/tahir4444?tab=achievements">
+    <img src="https://github-profile-trophy.vercel.app/?username=tahir4444&theme=onedark&no-frame=true&no-bg=false&margin-w=6&row=1" alt="GitHub Trophies" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=tahir4444&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Mohd Tahir GitHub Stats" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tahir4444&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" height="170" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=tahir4444&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
 ---
 
